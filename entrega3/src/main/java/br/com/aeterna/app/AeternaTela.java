@@ -311,7 +311,7 @@ public class AeternaTela extends JFrame {
     private String traduzirErroSql(SQLException ex) {
         String state = ex.getSQLState();
         if ("23505".equals(state)) {
-            return "Não é possível cadastrar: já existe um registro com esse ID, Nome ou Código.";
+            return "Não é possível cadastrar: já existe um registro com esse ID (chave primária).";
         }
         if ("23503".equals(state)) {
             return "Esta categoria está vinculada a outros registros e não pode ser removida.";
